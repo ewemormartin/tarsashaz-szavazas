@@ -1,0 +1,6 @@
+[submodule "tarsashaz-szavazas-back"]
+	path = tarsashaz-szavazas-back
+	url = https://github.com/ewemormartin/tarsashaz-szavazas-back.git
+[submodule "tarsashaz-szavazas-front"]
+	path = tarsashaz-szavazas-front
+	url = https://github.com/ewemormartin/tarsashaz-szavazas-front.git
